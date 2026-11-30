@@ -83,7 +83,7 @@ a { color: inherit; }
 .slot--parallel .tracks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .track { display: grid; gap: calc(var(--section-gap) * .68); min-width: 0; align-content: start; }
 .event { display: grid; gap: clamp(14px, 2vw, 30px); min-width: 0; overflow-wrap: anywhere; align-content: start; }
-.event-header { display: grid; justify-items: center; gap: clamp(9px, 1.3vw, 18px); text-align: center; min-width: 0; }
+.event-header { --header-gap: clamp(9px, 1.3vw, 18px); display: grid; justify-items: center; gap: var(--header-gap); text-align: center; min-width: 0; }
 .event-badges { display: flex; flex-direction: column; gap: 10px; align-items: center; min-width: 0; }
 .event-kind, .event-title { font-size: clamp(22px, 2.8vw, 38px); font-weight: 700; line-height: 1.18; text-wrap: balance; }
 .event-title--topic { font-size: clamp(19px, 2.2vw, 32px); font-weight: 400; line-height: 1.32; max-width: 39ch; }
@@ -92,6 +92,8 @@ a { color: inherit; }
 .body-notes { font-weight: 700; }
 .event-notes, .subtitle { max-width: 44ch; }
 .slot--parallel .event-title, .event--left .event-kind { justify-self: stretch; max-width: none; text-align: start; }
+#council .event-title { text-align: center; }
+#plenary .event-kind + .subtitle { margin-block-start: calc(6px - var(--header-gap)); }
 .badge--repeated { display: none; }
 .disclosure { border-block-start: 1px solid var(--line); }
 .disclosure summary { display: flex; align-items: center; justify-content: space-between; min-height: 48px; cursor: pointer; gap: 12px; padding: 10px 0; font-size: clamp(16px, 1.85vw, 26px); font-weight: 700; list-style: none; }
