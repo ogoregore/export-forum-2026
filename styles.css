@@ -99,6 +99,7 @@ a { color: inherit; }
 .chevron { flex: 0 0 auto; width: 18px; height: 18px; }
 .disclosure[open] > summary .chevron { transform: rotate(180deg); }
 .disclosure-body { display: grid; gap: .75em; padding-bottom: .2em; }
+.disclosure--companies .disclosure-body { gap: 1.15em; }
 .people-group h4 { font-size: 1em; margin-block: .25em .4em; }
 .people-list, .questions { padding: 0; list-style: none; display: grid; gap: .64em; }
 .people-list--columns { display: block; columns: 2; column-gap: var(--gutter); }
