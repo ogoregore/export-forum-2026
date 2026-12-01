@@ -112,6 +112,20 @@ a { color: inherit; }
 .questions li::before { content: "–"; position: absolute; left: 0; }
 .flags { display: flex; justify-content: center; gap: clamp(8px, 1.4vw, 18px); }
 .flags img { width: min(27%, 166px); height: auto; object-fit: contain; }
+.event-registration {
+  display: inline-flex;
+  justify-self: center;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  background-color: var(--ink);
+  color: var(--red);
+  text-decoration: none;
+  text-wrap: balance;
+}
+@media (hover: hover) {
+  .event-registration:hover { background-color: var(--warm); }
+}
 @media (max-width: 767px) {
   :root { --edge: clamp(14px, 5vw, 28px); --body: clamp(15px, 3.9vw, 20px); --section-gap: 42px; --gutter: 29px; }
   .hero { padding-bottom: 36px; }
